@@ -9,3 +9,25 @@
   Actuellement, il s'agit de construire l'environnement du jeux en commençant par la lecture de fichier contenant des données en 3 dimension et de les restituer dans une fenêtre.
 
 ## Screenshots
+
+Exemples :
+
+La locomotive : 
+
+![](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/Locomotive.png)
+
+L'avions de chasse jaguard
+
+![jaguard](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/jaguard.png)
+
+Le cube
+
+![cube](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/cube.png)
+
+Un rail tout simple
+
+![rail simple](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/rail%20simple.png)
+
+Des rails doubles avec un virage à 45°
+
+![Rails doubles](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/rail%20doubles.png)
