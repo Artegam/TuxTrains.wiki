@@ -8,6 +8,8 @@
 
   Actuellement, il s'agit de construire l'environnement du jeux en commençant par la lecture de fichier contenant des données en 3 dimension et de les restituer dans une fenêtre.
 
+  La couleur apparait sur les objets.
+
 ## Screenshots
 
 Exemples :
@@ -31,3 +33,6 @@ Un rail tout simple
 Des rails doubles avec un virage à 45°
 
 ![Rails doubles](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/rail%20doubles.png)
+
+Un rail en couleurs :
+![Rail couleur](https://raw.githubusercontent.com/Artegam/TuxTrains/Amelioration6/screenshots/Couleur3.png)
