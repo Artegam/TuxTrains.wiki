@@ -16,23 +16,23 @@ Exemples :
 
 La locomotive : 
 
-![](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/Locomotive.png)
+![](https://raw.githubusercontent.com/Artegam/TuxTrains/master/screenshots/Locomotive.png)
 
-L'avions de chasse jaguard
+L'avion de chasse jaguard
 
-![jaguard](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/jaguard.png)
+![jaguard](https://raw.githubusercontent.com/Artegam/TuxTrains/master/screenshots/jaguard.png)
 
 Le cube
 
-![cube](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/cube.png)
+![cube](https://raw.githubusercontent.com/Artegam/TuxTrains/master/screenshots/cube.png)
 
 Un rail tout simple
 
-![rail simple](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/rail%20simple.png)
+![rail simple](https://raw.githubusercontent.com/Artegam/TuxTrains/master/screenshots/rail%20simple.png)
 
 Des rails doubles avec un virage à 45°
 
-![Rails doubles](https://github.com/Artegam/TuxTrains/blob/Amelioration4/screenshots/rail%20doubles.png)
+![Rails doubles](https://raw.githubusercontent.com/Artegam/TuxTrains/master/screenshots/rail%20doubles.png)
 
 Un rail en couleurs :
 ![Rail couleur](https://raw.githubusercontent.com/Artegam/TuxTrains/Amelioration6/screenshots/Couleur3.png)
